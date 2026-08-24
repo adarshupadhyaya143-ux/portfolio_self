@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adarsh Upadhyay | CSE-AIML Student | Developer Portfolio</title>
+
+  <meta name="description" content="Portfolio of Adarsh Upadhyay, a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning, with interests in software development, data analytics, AI/ML and web development.">
+  <meta name="keywords" content="Adarsh Upadhyay, CSE AIML, AI ML Student, Data Analytics, Data Engineering, Web Developer, GLA University, Portfolio">
+  <meta name="author" content="Adarsh Upadhyay">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Adarsh Upadhyay | CSE-AIML Student | Developer Portfolio">
+  <meta property="og:description" content="B.Tech CSE-AIML student at GLA University building AI/ML, data and web projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/profile.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%23F5A623%22>◆</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo" aria-label="Adarsh Upadhyay home">
+        <span class="logo-mark">AU</span><span class="logo-caret">_</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active-link" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#certifications" class="nav-link" data-section="certifications">Certifications</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-text reveal">
+        <p class="eyebrow mono">$ whoami</p>
+        <h1 class="hero-title">Hi, I'm <span class="accent-text">Adarsh Upadhyay</span></h1>
+        <p class="hero-subtitle">Computer Science &amp; Engineering <span class="dot-sep">·</span> AI &amp; ML Student</p>
+        <p class="hero-tagline">Building intelligent, data-driven and user-focused digital solutions.</p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="assets/resume.pdf" class="btn btn-outline" download>Download Resume</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/adarsh-upadhyay-9363b9381" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/adarshupadhyaya143-ux" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.1c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="mailto:adarshupadhyaya143@gmail.com" class="social-btn" aria-label="Send email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg>
+            <span>Email</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-terminal reveal" aria-hidden="false">
+        <div class="terminal-window">
+          <div class="terminal-bar">
+            <span class="tdot td-1"></span><span class="tdot td-2"></span><span class="tdot td-3"></span>
+            <span class="terminal-title mono">profile.sh</span>
+          </div>
+          <div class="terminal-body mono" id="terminalBody">
+            <p class="tline"><span class="prompt">$</span> <span class="typed" data-text="cat education.txt"></span></p>
+            <p class="tline"><span class="prompt">$</span> <span class="typed" data-text="python skills.py --list"></span></p>
+            <p class="tline"><span class="prompt">$</span> <span class="typed" data-text="git status --focus"></span></p>
+            <p class="tline cursor-line"><span class="prompt">$</span> <span class="blink-cursor">▌</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-cue mono" aria-hidden="true">scroll<span class="scroll-arrow">↓</span></div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">$ cat about.md</p>
+      <h2 class="section-title reveal">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a B.Tech Computer Science &amp; Engineering student specializing in Artificial Intelligence &amp; Machine Learning
+            at GLA University, Mathura, Uttar Pradesh. I enjoy building real-world technology projects and steadily
+            strengthening my foundations across programming, AI/ML, data, and web development.
+          </p>
+          <p>
+            My interests span <strong>Artificial Intelligence</strong>, <strong>Machine Learning</strong>,
+            <strong>Data Analytics</strong>, <strong>Data Engineering</strong>, <strong>Software Development</strong>,
+            and <strong>Web Development</strong>. I like learning by building — turning coursework and self-study into
+            small, working applications rather than leaving them as theory.
+          </p>
+          <p>
+            I'm currently focused on deepening my understanding of data-driven systems while continuing to sharpen
+            my programming and problem-solving skills for internship and placement opportunities.
+          </p>
+        </div>
+
+        <div class="profile-card reveal">
+          <div class="profile-photo">
+            <img src="assets/profile.jpg" alt="Adarsh Upadhyay profile photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="avatar-initials mono" style="display:none;">
+              AU
+            </div>
+          </div>
+          <dl class="profile-facts mono">
+            <div><dt>Name</dt><dd>Adarsh Upadhyay</dd></div>
+            <div><dt>Degree</dt><dd>B.Tech CSE (AI &amp; ML)</dd></div>
+            <div><dt>University</dt><dd>GLA University</dd></div>
+            <div><dt>Branch</dt><dd>CSE &ndash; AIML</dd></div>
+            <div><dt>Location</dt><dd>Mathura, Uttar Pradesh, India</dd></div>
+            <div><dt>Focus</dt><dd>AI/ML, Data, Web Dev</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section class="section" id="education">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">$ cat education.txt</p>
+      <h2 class="section-title reveal">Education</h2>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tag-pill mono">2025 – Present · Pursuing</span>
+            <h3>B.Tech — Computer Science &amp; Engineering (AI &amp; ML)</h3>
+            <p class="timeline-org">GLA University, Mathura, Uttar Pradesh</p>
+            <p class="timeline-desc">Currently pursuing my undergraduate degree, building a strong foundation in
+              programming, data structures, machine learning, and data-driven systems.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tag-pill mono">2024 – 2025 · ISC</span>
+            <h3>Class XII</h3>
+            <p class="timeline-org">The Wood Heritage School</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="tag-pill mono">2022 – 2023 · ICSE</span>
+            <h3>Class X</h3>
+            <p class="timeline-org">The Wood Heritage School</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section" id="skills">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">$ python skills.py --list</p>
+      <h2 class="section-title reveal">Skills</h2>
+      <p class="section-sub reveal">Skills and tools I'm learning and actively working with as a CSE-AIML student.</p>
+
+      <div class="skills-grid">
+
+        <div class="skill-module reveal">
+          <h3 class="module-title mono">module: programming</h3>
+          <ul class="skill-list">
+            <li><span>Java</span><div class="bar"><div class="bar-fill" data-level="70"></div></div></li>
+            <li><span>Python</span><div class="bar"><div class="bar-fill" data-level="80"></div></div></li>
+            <li><span>SQL</span><div class="bar"><div class="bar-fill" data-level="70"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-module reveal">
+          <h3 class="module-title mono">module: frontend</h3>
+          <ul class="skill-list">
+            <li><span>HTML</span><div class="bar"><div class="bar-fill" data-level="85"></div></div></li>
+            <li><span>CSS</span><div class="bar"><div class="bar-fill" data-level="80"></div></div></li>
+            <li><span>JavaScript</span><div class="bar"><div class="bar-fill" data-level="70"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-module reveal">
+          <h3 class="module-title mono">module: ai_ml_data</h3>
+          <ul class="skill-list">
+            <li><span>Machine Learning</span><div class="bar"><div class="bar-fill" data-level="65"></div></div></li>
+            <li><span>Data Analytics</span><div class="bar"><div class="bar-fill" data-level="70"></div></div></li>
+            <li><span>Data Engineering</span><div class="bar"><div class="bar-fill" data-level="55"></div></div></li>
+            <li><span>Pandas</span><div class="bar"><div class="bar-fill" data-level="70"></div></div></li>
+            <li><span>Matplotlib</span><div class="bar"><div class="bar-fill" data-level="65"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-module reveal">
+          <h3 class="module-title mono">module: database_tools</h3>
+          <ul class="skill-list">
+            <li><span>DBMS</span><div class="bar"><div class="bar-fill" data-level="70"></div></div></li>
+            <li><span>Power BI</span><div class="bar"><div class="bar-fill" data-level="60"></div></div></li>
+            <li><span>Snowflake</span><div class="bar"><div class="bar-fill" data-level="50"></div></div></li>
+            <li><span>Postman</span><div class="bar"><div class="bar-fill" data-level="60"></div></div></li>
+            <li><span>Git / GitHub</span><div class="bar"><div class="bar-fill" data-level="75"></div></div></li>
+          </ul>
+        </div>
+
+      </div>
+      <p class="skills-note mono">// levels reflect current comfort as a student — not professional benchmarks</p>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATIONS ===================== -->
+  <section class="section" id="certifications">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">$ ls certifications/</p>
+      <h2 class="section-title reveal">Certifications</h2>
+      <p class="section-sub reveal">Microsoft, and ISO-certified programming &amp; web design certifications.</p>
+
+      <div class="cert-grid">
+        <div class="cert-card reveal">
+          <div class="cert-icon mono">MS</div>
+          <h3>Microsoft Certified: Azure Fundamentals (AZ-900)</h3>
+          <p class="cert-org">Issuer: <span>Microsoft</span></p>
+          <p class="cert-meta mono">Date: May 18, 2026 &nbsp;|&nbsp; ID: <span class="placeholder-inline">[ADD CREDENTIAL ID]</span></p>
+          <a href="#" class="btn btn-outline btn-sm">[ADD CREDENTIAL URL]</a>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon mono">C++</div>
+          <h3>C &amp; C++ Programming Language</h3>
+          <p class="cert-org">Issuer: <span>ISO Certified Organization</span></p>
+          <p class="cert-meta mono">Date: <span class="placeholder-inline">[ADD DATE]</span> &nbsp;|&nbsp; ID: <span class="placeholder-inline">[ADD CREDENTIAL ID]</span></p>
+          <a href="#" class="btn btn-outline btn-sm">[ADD CREDENTIAL URL]</a>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-icon mono">WD</div>
+          <h3>Web Designing</h3>
+          <p class="cert-org">Issuer: <span>ISO Certified Organization</span></p>
+          <p class="cert-meta mono">Date: <span class="placeholder-inline">[ADD DATE]</span> &nbsp;|&nbsp; ID: <span class="placeholder-inline">[ADD CREDENTIAL ID]</span></p>
+          <a href="#" class="btn btn-outline btn-sm">[ADD CREDENTIAL URL]</a>
+        </div>
+      </div>
+      <p class="skills-note mono">// certificate images and credential URLs weren't available — drop image files into assets/certificates/ and add each credential link when you have it (e.g. from LinkedIn's Licenses &amp; Certifications section)</p>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">$ ls projects/</p>
+      <h2 class="section-title reveal">Projects</h2>
+      <p class="section-sub reveal">A few project ideas aligned with my interests — swap in real screenshots, repos and live links as they're ready.</p>
+
+      <div class="project-filters mono reveal" id="projectFilters">
+        <button class="filter-btn active-filter" data-filter="all">all</button>
+        <button class="filter-btn" data-filter="web">web</button>
+        <button class="filter-btn" data-filter="ai">ai / data</button>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+
+        <article class="project-card reveal" data-cat="web">
+          <div class="project-image">
+            <img src="assets/projects/astrologer-app.jpg" alt="Astrologer web application preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="img-placeholder mono" style="display:none;">[ADD PROJECT IMAGE]<br><span class="ph-path">assets/projects/astrologer-app.jpg</span></div>
+          </div>
+          <div class="project-body">
+            <h3>Astrologer Web Application</h3>
+            <p>A responsive web app concept featuring an astrologer profile, horoscope section, zodiac sign browser, and an appointment/contact section.</p>
+            <div class="tag-row">
+              <span class="tag mono">HTML</span><span class="tag mono">CSS</span><span class="tag mono">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-outline">GitHub <em class="placeholder-tag">add link</em></a>
+              <a href="#" class="btn btn-sm btn-ghost">Live Demo <em class="placeholder-tag">add link</em></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-cat="web">
+          <div class="project-image">
+            <img src="assets/projects/learning-platform.jpg" alt="Online learning platform preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="img-placeholder mono" style="display:none;">[ADD PROJECT IMAGE]<br><span class="ph-path">assets/projects/learning-platform.jpg</span></div>
+          </div>
+          <div class="project-body">
+            <h3>Online Learning Platform</h3>
+            <p>A student-focused platform concept where learners can access educational content, earn points, and potentially redeem rewards. Backend can be added later.</p>
+            <div class="tag-row">
+              <span class="tag mono">HTML</span><span class="tag mono">CSS</span><span class="tag mono">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-outline">GitHub <em class="placeholder-tag">add link</em></a>
+              <a href="#" class="btn btn-sm btn-ghost">Live Demo <em class="placeholder-tag">add link</em></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-cat="ai">
+          <div class="project-image">
+            <img src="assets/projects/ai-data-project.jpg" alt="AI or data analytics project preview" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="img-placeholder mono" style="display:none;">[ADD PROJECT IMAGE]<br><span class="ph-path">assets/projects/ai-data-project.jpg</span></div>
+          </div>
+          <div class="project-body">
+            <h3>[ADD YOUR AI / DATA PROJECT TITLE]</h3>
+            <p>[ADD PROJECT DESCRIPTION] — placeholder for an AI/ML or Data Analytics project. Replace with your actual project details, e.g. dataset used, model/approach, and key outcome.</p>
+            <div class="tag-row">
+              <span class="tag mono">Python</span><span class="tag mono">Pandas</span><span class="tag mono">[ADD TECH]</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-sm btn-outline">GitHub <em class="placeholder-tag">add link</em></a>
+              <a href="#" class="btn btn-sm btn-ghost">Live Demo <em class="placeholder-tag">add link</em></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ACHIEVEMENTS ===================== -->
+  <section class="section" id="achievements">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">$ cat achievements.log</p>
+      <h2 class="section-title reveal">Achievements</h2>
+      <p class="section-sub reveal">Add real milestones as they happen — certifications, hackathons, academics, leadership, projects, and learning wins.</p>
+
+      <div class="achieve-grid">
+        <div class="achieve-card reveal">
+          <span class="achieve-tag mono">Certifications</span>
+          <p class="placeholder-inline">[ADD ACHIEVEMENT — e.g. completed certification details]</p>
+        </div>
+        <div class="achieve-card reveal">
+          <span class="achieve-tag mono">Hackathons</span>
+          <p class="placeholder-inline">[ADD HACKATHON PARTICIPATION / RESULT]</p>
+        </div>
+        <div class="achieve-card reveal">
+          <span class="achieve-tag mono">Academic</span>
+          <p class="placeholder-inline">[ADD ACADEMIC ACHIEVEMENT]</p>
+        </div>
+        <div class="achieve-card reveal">
+          <span class="achieve-tag mono">Leadership</span>
+          <p class="placeholder-inline">[ADD LEADERSHIP / CLUB ROLE]</p>
+        </div>
+        <div class="achieve-card reveal">
+          <span class="achieve-tag mono">Projects</span>
+          <p class="placeholder-inline">[ADD PROJECT MILESTONE]</p>
+        </div>
+        <div class="achieve-card reveal">
+          <span class="achieve-tag mono">Learning</span>
+          <p class="placeholder-inline">[ADD COURSE / LEARNING MILESTONE]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY WORK WITH ME ===================== -->
+  <section class="section section-tight" id="why">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">$ cat strengths.json</p>
+      <h2 class="section-title reveal">Why Work With Me</h2>
+
+      <div class="why-grid">
+        <div class="why-card reveal"><h3>Continuous Learner</h3><p>I actively pick up new tools and concepts across AI/ML, data, and web development.</p></div>
+        <div class="why-card reveal"><h3>Problem-Solving Mindset</h3><p>I enjoy breaking down problems and working through them methodically.</p></div>
+        <div class="why-card reveal"><h3>AI/ML Curiosity</h3><p>Genuinely interested in how intelligent systems are designed and trained.</p></div>
+        <div class="why-card reveal"><h3>Strong Programming Base</h3><p>Comfortable across Java, Python, and SQL as core building blocks.</p></div>
+        <div class="why-card reveal"><h3>Data-Driven Thinking</h3><p>I like grounding decisions in data using tools like Pandas and Power BI.</p></div>
+        <div class="why-card reveal"><h3>Builder's Mindset</h3><p>I prefer building real, working projects over leaving concepts as theory.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section" id="contact">
+    <div class="section-inner">
+      <p class="eyebrow mono reveal">$ ./contact.sh</p>
+      <h2 class="section-title reveal">Contact</h2>
+      <p class="section-sub reveal">Have an opportunity or question? Send a message below.</p>
+
+      <div class="contact-grid">
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="cf-name">Name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Your full name" required>
+            <span class="error-msg" id="err-name"></span>
+          </div>
+          <div class="form-row">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+            <span class="error-msg" id="err-email"></span>
+          </div>
+          <div class="form-row">
+            <label for="cf-subject">Subject</label>
+            <input type="text" id="cf-subject" name="subject" placeholder="What's this about?" required>
+            <span class="error-msg" id="err-subject"></span>
+          </div>
+          <div class="form-row">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+            <span class="error-msg" id="err-message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-status mono" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form-note">Note: this form validates on the frontend only — connect a backend or email service (e.g. Formspree, EmailJS) to actually deliver messages.</p>
+        </form>
+
+        <div class="contact-side reveal">
+          <div class="contact-item">
+            <span class="mono contact-label">email</span>
+            <a href="mailto:adarshupadhyaya143@gmail.com">adarshupadhyaya143@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="mono contact-label">phone</span>
+            <a href="tel:+917905219150">+91 79052 19150</a>
+          </div>
+          <div class="contact-item">
+            <span class="mono contact-label">linkedin</span>
+            <a href="https://www.linkedin.com/in/adarsh-upadhyay-9363b9381" target="_blank" rel="noopener noreferrer">/in/adarsh-upadhyay</a>
+          </div>
+          <div class="contact-item">
+            <span class="mono contact-label">github</span>
+            <a href="https://github.com/adarshupadhyaya143-ux" target="_blank" rel="noopener noreferrer">/adarshupadhyaya143-ux</a>
+          </div>
+          <div class="contact-item">
+            <span class="mono contact-label">location</span>
+            <span>Mathura, Uttar Pradesh, India</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© <span id="year"></span> Adarsh Upadhyay</p>
+      <p class="footer-sub mono">Built with HTML, CSS &amp; JavaScript</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/adarsh-upadhyay-9363b9381" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/adarshupadhyaya143-ux" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="mailto:adarshupadhyaya143@gmail.com" aria-label="Email">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
